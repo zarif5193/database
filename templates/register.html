@@ -1,0 +1,562 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Register | Your Website</title>
+
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #243b55,
+            transparent 40%
+        ),
+
+        radial-gradient(
+            circle at bottom right,
+            #141e30,
+            transparent 45%
+        ),
+
+        #080b12;
+
+    color: white;
+}
+
+
+.register-container {
+
+    width: 100%;
+
+    max-width: 420px;
+
+    padding: 40px 35px;
+
+    background:
+        rgba(255,255,255,0.07);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.12);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 25px 70px
+        rgba(0,0,0,0.45);
+
+    animation:
+        fadeUp 0.8s ease;
+}
+
+
+.logo {
+
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6c63ff,
+            #8f7cff
+        );
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+
+h1 {
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 8px;
+}
+
+
+.subtitle {
+
+    text-align: center;
+
+    color: #a9afbd;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+
+.input-group {
+
+    margin-bottom: 18px;
+}
+
+
+label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #d9dce5;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.input-box {
+
+    position: relative;
+}
+
+
+input {
+
+    width: 100%;
+
+    padding:
+        15px 45px 15px 16px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.12);
+
+    border-radius: 12px;
+
+    outline: none;
+
+    background:
+        rgba(255,255,255,0.06);
+
+    color: white;
+
+    font-size: 15px;
+}
+
+
+input:focus {
+
+    border-color: #7b72ff;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(123,114,255,0.12);
+}
+
+
+.eye {
+
+    position: absolute;
+
+    right: 15px;
+
+    top: 50%;
+
+    transform:
+        translateY(-50%);
+
+    cursor: pointer;
+}
+
+
+.terms {
+
+    display: flex;
+
+    gap: 8px;
+
+    margin: 5px 0 22px;
+
+    color: #8f96a5;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+.terms input {
+
+    width: auto;
+
+    margin-top: 3px;
+}
+
+
+.terms a {
+
+    color: #928aff;
+
+    text-decoration: none;
+}
+
+
+.register-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6c63ff,
+            #8f7cff
+        );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.login {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #969dac;
+
+    font-size: 14px;
+}
+
+
+.login a {
+
+    color: #9b93ff;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    margin-left: 5px;
+}
+
+
+.footer {
+
+    text-align: center;
+
+    margin-top: 23px;
+
+    color: #606675;
+
+    font-size: 11px;
+}
+
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .register-container {
+
+        padding:
+            35px 24px;
+
+        border-radius: 20px;
+    }
+
+    h1 {
+
+        font-size: 26px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="register-container">
+
+
+    <div class="logo">
+        Z
+    </div>
+
+
+    <h1>
+        Create Account
+    </h1>
+
+
+    <p class="subtitle">
+        Create your account to get started
+    </p>
+
+
+    <form
+        action="/register"
+        method="POST"
+    >
+
+
+        <div class="input-group">
+
+            <label for="name">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="email">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="password">
+                Password
+            </label>
+
+            <div class="input-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create a password"
+                    minlength="6"
+                    required
+                >
+
+                <span
+                    class="eye"
+                    onclick="togglePassword('password','eye1')"
+                    id="eye1"
+                >
+                    👁
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="confirmPassword">
+                Confirm Password
+            </label>
+
+            <div class="input-box">
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Confirm your password"
+                    minlength="6"
+                    required
+                >
+
+                <span
+                    class="eye"
+                    onclick="togglePassword('confirmPassword','eye2')"
+                    id="eye2"
+                >
+                    👁
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="terms">
+
+            <input
+                type="checkbox"
+                required
+            >
+
+            <span>
+
+                I agree to the
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+                and
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+            </span>
+
+        </div>
+
+
+        <button
+            type="submit"
+            class="register-btn"
+        >
+
+            Create Account
+
+        </button>
+
+
+    </form>
+
+
+    <div class="login">
+
+        Already have an account?
+
+        <a href="/">
+            Login
+        </a>
+
+    </div>
+
+
+    <div class="footer">
+
+        © 2026 Your Website.
+        All rights reserved.
+
+    </div>
+
+
+</div>
+
+
+<script>
+
+function togglePassword(inputId, eyeId) {
+
+    const password =
+        document.getElementById(inputId);
+
+    const eye =
+        document.getElementById(eyeId);
+
+
+    if (password.type === "password") {
+
+        password.type = "text";
+
+        eye.textContent = "🙈";
+
+    }
+
+    else {
+
+        password.type = "password";
+
+        eye.textContent = "👁";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
+```
